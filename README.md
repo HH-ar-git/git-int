@@ -53,7 +53,7 @@ py-tiny-claw/
 
 ## 课程实验：第 9 章 飞书集成 + 第 10 章 终端模式
 
-目录 `py-tiny-claw-ch9-ch10/` 是 AI 智能体开发基础第 9、10 章两个实验合一的完整代码：
+目录 `py-tiny-claw-feishu/` 是 AI 智能体开发基础第 9、10 章两个实验合一的完整代码：
 
 - `internal/engine/reporter.py`：Reporter 汇报接口（4 个抽象方法）
 - `internal/engine/feishu` 之外的 `internal/feishu/bot.py`：FeishuBot 收 + FeishuReporter 发（第 9 章）
@@ -63,7 +63,7 @@ py-tiny-claw/
 - `实验报告-飞书集成.md`、`实验报告-终端模式.md`：实验记录与思考题
 
 ```bash
-cd py-tiny-claw-ch9-ch10
+cd py-tiny-claw-feishu
 pip install -r requirements.txt
 python test_feishu.py
 python test_terminal.py
