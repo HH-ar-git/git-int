@@ -16,7 +16,7 @@
 ## 目录结构
 
 ```text
-py-tiny-claw/
+py-tiny-claw-feishu/
 ├── .env.example                  # 环境变量样例，真正的 .env 不要提交
 ├── requirements.txt
 ├── README.md
