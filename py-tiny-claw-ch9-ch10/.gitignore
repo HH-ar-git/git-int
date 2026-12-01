@@ -1,0 +1,23 @@
+# 环境变量与密钥：绝不提交（模板文件除外）
+.env
+*.env
+.env.*
+!.env.example
+
+# 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 编辑器
+.idea/
+.vscode/
+.DS_Store
+
+# Agent 运行产物
+workspace/*
+!workspace/README.md
